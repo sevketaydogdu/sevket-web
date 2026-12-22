@@ -70,5 +70,8 @@
       "extends": "universe/native"
     },
     "private": true
+  },
+  "resolutions": {
+    "**/simple-plist/plist": "5.2.2"
   }
 }

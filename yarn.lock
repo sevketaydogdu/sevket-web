@@ -6758,13 +6758,12 @@ pkg-up@^3.1.0:
   dependencies:
     find-up "^3.0.0"
 
-plist@^3.0.5:
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/plist/-/plist-3.1.1.tgz#fa6099e1e3cf6ea180258ebe6378ea3878c2c841"
-  integrity sha512-ZIfcLJC+7E7FBFnDxm9MPmt7D+DidyQ26lewieO75AdhA2ayMtsJSES0iWzqJQbcVRSrTufQoy0DR94xHue0oA==
+plist@5.2.2, plist@^3.0.5:
+  version "5.2.2"
+  resolved "https://registry.yarnpkg.com/plist/-/plist-5.2.2.tgz#d30eff7eab209e8a37fee3280b2d0b05211aea54"
+  integrity sha512-RbXXDtOw7DlOUi2yDP0b9TBF67AV1LHDp6uR6hCLxJ08WI4TKCt7PqcFNKtOWNG9t3la1CEZ6cn0GMcnYXFBaA==
   dependencies:
     "@xmldom/xmldom" "^0.9.10"
-    base64-js "^1.5.1"
     xmlbuilder "^15.1.1"
 
 pngjs@^3.3.0:
